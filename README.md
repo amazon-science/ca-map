@@ -125,7 +125,7 @@ This will generate predictions with performance metrics and visualizations in th
 ## Citation
 
 Luca Giancardo*, Melih Yilmaz, Edward Lee, Ke Ren, Yue Zhao, Gordon Trang,
-Kemal Sonmez, Lan Guo, Nina Cheng. "Context-aware multi-property antibody predictor: a novel framework integrating text and protein language models". npj Syst Biol Appl https://doi.org/10.1038/s41540-026-00723-1 (2026).
+Kemal Sonmez, Lan Guo, Nina Cheng. "Context-aware multi-property antibody predictor: a novel framework integrating text and protein language models". npj Syst Biol Appl 12, 95 (2026). [https://doi.org/10.1038/s41540-026-00723-1](https://doi.org/10.1038/s41540-026-00723-1)
 
 
 ## License
